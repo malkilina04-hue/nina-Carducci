@@ -354,3 +354,39 @@ input[type="submit"] {
 	}
 }
 
+/* Remise de la taille des citations et de l'introduction */
+.quote__text {
+  font-size: calc(1.375rem + 1.5vw);
+  line-height: 1.2;
+  margin-bottom: 0.5rem;
+}
+@media (min-width: 1200px) {
+  .quote__text {
+    font-size: 2.5rem;
+  }
+}
+#about-me p.about-me__introduction {
+  width: 60%;
+  font-size: 1rem;
+  line-height: 1.2;
+  margin-bottom: 0.5rem;
+}
+@media (max-width: 1000px) {
+  #about-me p.about-me__introduction {
+    width: 100%;
+  }
+}
+
+/* Les titres h2 gardent la taille qu'avaient les anciens h3 */
+h2 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  line-height: 1.2;
+  font-size: calc(1.3rem + 0.6vw);
+}
+@media (min-width: 1200px) {
+  h2 {
+    font-size: 1.75rem;
+  }
+}
